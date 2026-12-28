@@ -14,6 +14,16 @@ Dacă e mult prea mult, ceri poza din aplicație: poate sunt două luni la un lo
 Dacă e în grafic, nu te urci în mașină.
 Pragurile le schimbi într-un fișier, nu faci alt program pentru fiecare firmă.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python3 -m fisa_service examples/sample.json
+```
+
+Îi dai iunie, 5.5 kWp, 1300 kWh/kWp, 620 kWh citiți, invertor pornit.
+Îți răspunde banda `nu`, așteptat 915: „A făcut 620 kWh, așteptat cam 915. Umbră nouă, un string, sau praf gros.”
+Firma schimbă pragurile și cotele lunilor în `config/default.json`.
+
 ## Problem
 
 A client says the plant is not producing. One monthly total is a bad reason to drive across the county: January is supposed to be small, July is not. Calling every time wastes the trip. Ignoring a dead inverter loses the client.
@@ -103,6 +113,8 @@ Real output, saved at `examples/sample.out.json`:
 ```
 
 ## Deploy
+
+Deploying for a paying client needs a commercial license; evaluation and private edits are free. See LICENSE.
 
 Run these from the repo root. The data file is the month you want to judge (a JSON object). The tool only reads it. Mount it read-only. Client data is not written into the image.
 
