@@ -1,0 +1,56 @@
+{
+  "low_ratio": 0.7,
+  "high_ratio": 1.35,
+  "quiet_kwh": 20,
+  "offline_kwh": 40,
+  "months": [
+    {
+      "id": "ian",
+      "share": 0.035
+    },
+    {
+      "id": "feb",
+      "share": 0.048
+    },
+    {
+      "id": "mar",
+      "share": 0.078
+    },
+    {
+      "id": "apr",
+      "share": 0.098
+    },
+    {
+      "id": "mai",
+      "share": 0.118
+    },
+    {
+      "id": "iun",
+      "share": 0.128
+    },
+    {
+      "id": "iul",
+      "share": 0.132
+    },
+    {
+      "id": "aug",
+      "share": 0.122
+    },
+    {
+      "id": "sep",
+      "share": 0.095
+    },
+    {
+      "id": "oct",
+      "share": 0.07
+    },
+    {
+      "id": "noi",
+      "share": 0.045
+    },
+    {
+      "id": "dec",
+      "share": 0.031
+    }
+  ]
+}
